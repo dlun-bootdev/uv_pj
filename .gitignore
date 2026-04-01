@@ -5,8 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
-game_state.jsonl
 
+# pygame log
+game_state.jsonl
+game_events.jsonl
 
 # Virtual environments
 .venv

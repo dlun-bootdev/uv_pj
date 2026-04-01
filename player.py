@@ -1,8 +1,8 @@
 import pygame
 import constants
-import circleshape
+from circleshape import CircleShape
 
-class Player(circleshape.CircleShape):
+class Player(CircleShape):
     def __init__(self, x, y):
         super().__init__(x, y, constants.PLAYER_RADIUS)
         self.rotation = 0
